@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact — Portofolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+  <div class="container">
+    <aside class="sidebar" aria-label="Sidebar">
+      <div class="brand">
+        <div class="logo">Q</div>
+        <div>
+          <div class="name">Queensha Alya Risty</div>
+        </div>
+      </div>
+      <nav class="nav" role="navigation">
+        <a href="index.html" data-link="home">About Me</a>
+        <a href="profil.html" data-link="about">Profil</a>
+        <a href="experience.html" data-link="experience">Experience</a>
+        <a href="skills.html" data-link="skills">Skills</a>
+        <a href="certificate.html" data-link="certificate">Sertifikat</a>
+        <a href="contact.html" data-link="contact">Contact</a>
+      </nav>
+      <div class="footer">Queensha</div>
+    </aside>
+    <main class="content">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:18px">
+        <div class="mobile-toggle" id="mobileBtn">☰ Menu</div>
+        <div class="p-muted">Portofolio digital</div>
+      </div>
+      <div class="card">
+        <div class="h1">Contact</div>
+<div class="section">
+  <form id="contactForm" onsubmit="event.preventDefault(); alert('Form submitted — ini hanya demo');" style="display:grid;gap:10px;margin-top:10px">
+    <input placeholder="Nama lengkap" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit">
+    <input placeholder="Email" type="email" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit">
+    <textarea placeholder="Pesan singkat" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:transparent;color:inherit"></textarea>
+    <button class="btn" type="submit">Kirim Pesan</button>
+  </form>
+</div>
+
+      </div>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
